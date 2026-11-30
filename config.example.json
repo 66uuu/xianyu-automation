@@ -1,0 +1,11 @@
+{
+  "keywords": [],
+  "max_price": null,
+  "pages": 1,
+  "limit": 20,
+  "timeout_sec": 180,
+  "goofish_exe": "goofish",
+  "webhook_url": "",
+  "output_dir": "data",
+  "notes": "keywords 为空时不执行搜索；填入关键词后可由计划任务定时运行。"
+}

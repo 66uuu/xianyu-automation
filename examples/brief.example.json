@@ -1,0 +1,15 @@
+{
+  "slug": "demo",
+  "title": "示例数字商品 标题 30 字内",
+  "price": 1.99,
+  "delivery": "无需邮寄",
+  "images": ["主图.png", "详情长图.png"],
+  "desc": "【一句话】\n用一句话说清这个商品解决什么问题。\n\n【你会拿到】\n文档 + 模板 + 脚本 + 验收清单。\n\n【怎么用】\n按 00_先读我 的顺序走。\n\n【说清楚】\n不含账号、Cookie、客户资料；虚拟资料拍下不退。",
+  "delivery_zip": "交付包/demo.zip",
+  "category_json": {
+    "cat_id": "50023914",
+    "cat_name": "AI办公提效工具",
+    "channel_cat_id": "202145854",
+    "tb_cat_id": ""
+  }
+}

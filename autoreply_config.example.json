@@ -1,0 +1,61 @@
+{
+  "enabled": true,
+  "max_replies_per_run": 5,
+  "chat_cooldown_seconds": 120,
+  "fallback_cooldown_seconds": 43200,
+  "sensitive_keywords": ["退款", "退货", "投诉", "举报", "骗子", "报警", "工商", "差评", "维权", "起诉"],
+  "ack_keywords": ["好的", "谢谢", "收到", "在吗", "你好", "嗯", "行", "可以", "麻烦", "请问"],
+  "outgoing_block_keywords": ["微信", "vx", "v信", "qq", "电话", "手机号", "加我", "支付宝", "转账", "二维码", "扫码"],
+  "product_keywords": {
+    "demo": ["示例商品", "demo"]
+  },
+  "generic_rules": [
+    {
+      "name": "greeting",
+      "keywords": ["在吗", "你好", "在么", "有人吗"],
+      "reply": "在的，请直接说商品名和问题，我看到就回。"
+    },
+    {
+      "name": "price_both",
+      "keywords": ["多少钱", "价格", "怎么卖"],
+      "reply": "具体看商品页；工作流类大多 1.99，拍下发网盘。"
+    },
+    {
+      "name": "paid_unknown",
+      "keywords": ["已拍", "已付款", "付款了", "拍下了", "下单了"],
+      "reply": "收到，回复你拍的商品名，我发对应链接。"
+    }
+  ],
+  "product_rules": {
+    "demo": [
+      {
+        "name": "demo_paid",
+        "keywords": ["已拍", "已付款", "付款了", "拍下了", "下单了", "发货了吗"],
+        "reply": "收到，感谢下单～\n示例商品交付链接：\n{demo}\n链接打不开直接回我。"
+      },
+      {
+        "name": "demo_price",
+        "keywords": ["多少钱", "价格", "怎么卖", "费用"],
+        "reply": "示例商品 ¥1.99，拍下发网盘。"
+      },
+      {
+        "name": "demo_delivery",
+        "keywords": ["发货", "多久", "怎么发", "交付"],
+        "reply": "数字资料，拍下发网盘链接，24 小时内。"
+      },
+      {
+        "name": "demo_contents",
+        "keywords": ["包含", "有什么", "内容", "目录"],
+        "reply": "包含示例文档和脚本；不含账号、Cookie 和个人信息。"
+      }
+    ]
+  },
+  "fallback_reply": "在的，请直接说商品名和问题。",
+  "fallback_reply_by_product": {
+    "demo": "示例商品 1.99，拍下发网盘。"
+  },
+  "image_reply": "图片收到，稍后回复你～",
+  "delivery_links": {
+    "demo": "https://gofile.io/d/EXAMPLE"
+  }
+}

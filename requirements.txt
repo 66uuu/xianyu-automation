@@ -1,0 +1,2 @@
+Pillow>=10.0.0
+goofish-cli==0.7.0

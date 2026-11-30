@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+data/
+products/*
+!products/README.md
+autoreply_config.json
+config.json
+*.log
+*.zip
+*.png
+*.jpg
+*.jpeg
+XianyuAutoAgent/
